@@ -61,7 +61,19 @@ function build(): PostgresJsDatabase<Schema> {
   // how you exhausted Supabase's connection limit. Here the opposite bites:
   // pages that fan out (the Study hub fires ten queries through one
   // Promise.allSettled) were queueing four deep against a pool of three.
-  const client = postgres(connectionString, { prepare: false, max: 10, idle_timeout: 20 });
+  //
+  // search_path: the app's tables live in the `app` schema of the shared Railway
+  // Postgres (Vitals owns `vitals` beside it). The Drizzle schema names tables
+  // unqualified, so the connection resolves them in `app` first; `public` stays
+  // on the path because that is where the vector extension's halfvec type and
+  // operators are installed. Override with DATABASE_SEARCH_PATH (e.g. "public"
+  // to point an old build at the pre-move Supabase database).
+  const client = postgres(connectionString, {
+    prepare: false,
+    max: 10,
+    idle_timeout: 20,
+    connection: { search_path: process.env.DATABASE_SEARCH_PATH || "app,public" },
+  });
   return pgDrizzle(client, { schema });
 }
 

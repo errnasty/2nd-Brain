@@ -1,4 +1,4 @@
-/* Second Brain service worker.
+/* Doppelgänger service worker.
  *
  * Goals (deliberately minimal):
  *  1. Installable PWA (manifest + SW = install prompt on mobile).

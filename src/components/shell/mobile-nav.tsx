@@ -66,7 +66,7 @@ const TITLES: Record<string, string> = {
 
 function titleFor(pathname: string): string {
   const hit = Object.keys(TITLES).find((p) => pathname === p || pathname.startsWith(p));
-  return hit ? TITLES[hit] : "Second Brain";
+  return hit ? TITLES[hit] : "Doppelgänger";
 }
 
 /**
@@ -318,7 +318,7 @@ function FolderDrawer({ open, onClose }: { open: boolean; onClose: () => void })
         <div className="flex items-center justify-between border-b border-border px-4 py-3">
           <div className="flex items-center gap-2">
             <BrandMark className="h-[14px] w-[17px] text-foreground" />
-            <span className="text-sm font-semibold">Second Brain</span>
+            <span className="text-sm font-semibold">Doppelgänger</span>
           </div>
           <button onClick={onClose} className="rounded p-1 text-muted-foreground hover:bg-accent">
             <X className="h-4 w-4" />

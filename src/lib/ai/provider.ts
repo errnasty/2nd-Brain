@@ -79,7 +79,7 @@ export function openrouterClient() {
     openrouterClientSingleton = createOpenAI({
       baseURL: "https://openrouter.ai/api/v1",
       apiKey: openrouterKey() ?? "",
-      headers: { "X-Title": "Second Brain" },
+      headers: { "X-Title": "Doppelganger" },
     });
   }
   return openrouterClientSingleton;
@@ -103,7 +103,7 @@ export function openrouterReasoningClient() {
   if (!openrouterReasoningClientSingleton) {
     openrouterReasoningClientSingleton = createOpenRouter({
       apiKey: openrouterKey() ?? "",
-      headers: { "X-Title": "Second Brain" },
+      headers: { "X-Title": "Doppelganger" },
     });
   }
   return openrouterReasoningClientSingleton;

@@ -93,7 +93,7 @@ function SignupFormInner({ requiresInvite }: { requiresInvite: boolean }) {
           <div className="editorial-eyebrow justify-center">Vol. III · Personal Edition</div>
           <div className="mt-1.5 flex items-center justify-center gap-2.5">
             <BrandMark className="h-6 w-[29px] text-foreground" />
-            <div className="editorial-display text-2xl font-semibold">Second Brain</div>
+            <div className="editorial-display text-2xl font-semibold">Doppelgänger</div>
           </div>
         </div>
       <Card className="w-full">
@@ -102,7 +102,7 @@ function SignupFormInner({ requiresInvite }: { requiresInvite: boolean }) {
           <CardDescription className="italic">
             {requiresInvite
               ? "This server is invite-only. Enter your invite code to join."
-              : "Start building your Second Brain."}
+              : "Create your double."}
           </CardDescription>
         </CardHeader>
         <CardContent>

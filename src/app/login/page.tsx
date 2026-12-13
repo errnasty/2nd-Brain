@@ -68,13 +68,13 @@ function LoginForm() {
           <div className="editorial-eyebrow justify-center">Vol. III · Personal Edition</div>
           <div className="mt-1.5 flex items-center justify-center gap-2.5">
             <BrandMark className="h-6 w-[29px] text-foreground" />
-            <div className="editorial-display text-2xl font-semibold">Second Brain</div>
+            <div className="editorial-display text-2xl font-semibold">Doppelgänger</div>
           </div>
         </div>
       <Card className="w-full">
         <CardHeader>
           <CardTitle className="editorial-display text-2xl">Sign in</CardTitle>
-          <CardDescription className="italic">Welcome back to your Second Brain.</CardDescription>
+          <CardDescription className="italic">Welcome back.</CardDescription>
         </CardHeader>
         <CardContent>
           <form onSubmit={handleSubmit} className="space-y-4">

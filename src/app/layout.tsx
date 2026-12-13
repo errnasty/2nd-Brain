@@ -13,7 +13,7 @@ const lora = Lora({ subsets: ["latin"], display: "swap", variable: "--font-lora"
 const dmSans = DM_Sans({ subsets: ["latin"], display: "swap", variable: "--font-dm-sans" });
 
 export const metadata: Metadata = {
-  title: "Second Brain",
+  title: "Doppelgänger",
   description: "Your RSS reader, knowledge base, and AI briefing engine.",
   manifest: "/manifest.webmanifest",
   icons: {

@@ -4,9 +4,9 @@ import { ArrowRight } from "lucide-react";
 import { CORE_LOOP, GUIDE_SECTIONS, SHORTCUTS, GUIDE_ICON } from "@/data/guide";
 
 export const metadata: Metadata = {
-  title: "Guide — Second Brain",
+  title: "Guide — Doppelgänger",
   description:
-    "How to use Second Brain: capture, organize, distill, and express. A plain-English tour of every feature.",
+    "How to use Doppelgänger: capture, organize, distill, and express. A plain-English tour of every feature.",
 };
 
 function Kbd({ children }: { children: React.ReactNode }) {
@@ -39,7 +39,7 @@ export default function GuidePage() {
             className="editorial-display mt-3"
             style={{ fontSize: "clamp(2rem, 6vw, 3.25rem)" }}
           >
-            Your Second Brain, in plain English.
+            Doppelgänger, in plain English.
           </h1>
           <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted-foreground">
             A private home for everything you read, write, and want to remember — with an AI that
@@ -159,7 +159,7 @@ export default function GuidePage() {
         <footer className="mt-14 flex flex-col items-start gap-3 border-t border-border pt-6 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-2 text-sm text-muted-foreground">
             <GuideIcon className="h-4 w-4" />
-            That&rsquo;s the whole app. Now go build your Second Brain.
+            That&rsquo;s the whole app. Now go build your double.
           </div>
           <div className="flex items-center gap-3 text-sm">
             <Link href="/login" className="text-muted-foreground hover:text-foreground">

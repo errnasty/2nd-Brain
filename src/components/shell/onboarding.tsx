@@ -110,7 +110,7 @@ const TOUR_STEPS = [
         citations. <Kbd>⌘K</Kbd> opens search, <Kbd>c</Kbd> captures, <Kbd>g</Kbd> then a letter
         jumps between sections, <Kbd>?</Kbd> shows every shortcut.{" "}
         <Keyboard className="inline h-3.5 w-3.5 align-text-bottom" /> That&apos;s the tour — enjoy
-        building your Second Brain.
+        building your double.
       </>
     ),
   },
@@ -240,7 +240,7 @@ export function Onboarding({
               <>
                 {header("Welcome", <BrandMark className="h-5 w-6 text-foreground" />)}
                 <DialogPrimitive.Title className="editorial-display mt-4 text-2xl" style={{ letterSpacing: "-0.018em" }}>
-                  Your Second Brain.
+                  Your double.
                 </DialogPrimitive.Title>
                 <DialogPrimitive.Description className="mt-2 text-[15px] leading-relaxed text-muted-foreground">
                   A private home for everything you read, write, and want to remember — with an AI

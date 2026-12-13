@@ -1,5 +1,11 @@
 # Deploy & Setup Guide
 
+> **Doppelgänger (December 2026):** the app's data no longer lives in Supabase. It is
+> in the shared Railway pgvector Postgres, in the `app` schema, created by
+> `node scripts/db/migrate.mjs` from `db/migrations/`. Supabase is used for sign-in
+> only, so the database, `supabase/migrations/` and `supabase/policies.sql` steps below
+> are history. See [docs/PHASE0.md](docs/PHASE0.md) for the move and the variables.
+
 End-to-end walkthrough to take this repo from zero to a working `https://your-app.up.railway.app` running on Supabase. Assumes you've never deployed it before. Time budget: ~30–45 min.
 
 This guide uses **Railway** for hosting and **GitHub Actions** for cron (free, host-agnostic).

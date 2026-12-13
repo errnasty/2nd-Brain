@@ -3,6 +3,7 @@
 import { timingSafeEqual } from "node:crypto";
 import { headers } from "next/headers";
 import { checkIpRateLimit, requestIp } from "@/lib/ip-rate-limit";
+import { isEmailAllowed } from "@/lib/allowed-emails";
 
 export type InviteSignupResult =
   | { ok: true }
@@ -45,6 +46,9 @@ export async function inviteSignupAction(
   }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return { ok: false, error: "Enter a valid email address." };
+  }
+  if (!isEmailAllowed(email)) {
+    return { ok: false, error: "This email is not invited to this app." };
   }
   if (password.length < 8) {
     return { ok: false, error: "Password must be at least 8 characters." };

@@ -84,7 +84,7 @@ export function Sidebar({
         <div className="flex items-center gap-2">
           <BrandMark className="h-[15px] w-[18px] text-foreground" />
           <div className="flex items-baseline gap-1.5">
-            <span className="text-base font-semibold leading-none tracking-tight">Second Brain</span>
+            <span className="text-base font-semibold leading-none tracking-tight">Doppelgänger</span>
             {volume != null && (
               <span
                 className="font-mono text-[10px] uppercase tracking-[0.08em]"

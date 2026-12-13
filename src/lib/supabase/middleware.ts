@@ -1,5 +1,6 @@
 import { createServerClient, type CookieOptions } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { isEmailAllowed } from "@/lib/allowed-emails";
 
 /**
  * Request header carrying the middleware-verified Supabase user to server
@@ -49,6 +50,10 @@ export async function updateSession(request: NextRequest) {
     } = await supabase.auth.getUser();
     user = verified;
   }
+  // An authentic account that is not on ALLOWED_EMAILS is treated as signed
+  // out everywhere: Supabase's sign-up toggle is one dashboard click from
+  // letting anyone in, so the app does not rely on it.
+  if (user && !isEmailAllowed(user.email)) user = null;
 
   const pathname = request.nextUrl.pathname;
   const isAuthRoute =

@@ -27,6 +27,18 @@ export type ChangelogEntry = {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    id: "2026-12-13",
+    date: "December 13, 2026",
+    title: "Second Brain is now Doppelgänger",
+    tag: "improvement",
+    summary:
+      "The app has a new name and a new home for your data. Your notes, feeds, flashcards and settings come with you unchanged; body and money tabs arrive in later updates.",
+    items: [
+      "Only invited accounts can sign in.",
+      "Your library now lives on the same server as your health data, ready for the new tabs.",
+    ],
+  },
+  {
     id: "2026-09-19",
     date: "September 19, 2026",
     title: "Semantic search keeps a rolling month, and stops growing forever",

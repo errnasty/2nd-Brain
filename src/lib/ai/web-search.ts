@@ -28,7 +28,7 @@ export async function searchWeb(query: string, max = MAX_SNIPPETS): Promise<{ ti
   const url = `https://html.duckduckgo.com/html/?q=${encodeURIComponent(query)}`;
   const res = await fetch(url, {
     headers: {
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 SecondBrain/1.0",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Doppelganger/1.0",
       "Accept-Language": "en-US,en;q=0.9",
     },
     signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),

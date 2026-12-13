@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils";
 
 /**
- * The Second Brain mark — a small layered neural net (3 inputs → 1 hidden → 2
+ * The Doppelgänger mark — a small layered neural net (3 inputs → 1 hidden → 2
  * outputs). Monochrome by design: strokes and nodes use `currentColor`, so the
  * mark inherits its surroundings' text color and works on any theme/palette
  * without variants. This is the simplified "funnel" form used inline at UI
@@ -10,7 +10,7 @@ import { cn } from "@/lib/utils";
  * viewBox is 140×120 (wider than tall) to match the wordmark lockup — pass a
  * width via `className` (e.g. `h-4 w-[19px]`) or let it fill its box.
  */
-export function BrandMark({ className, title = "Second Brain" }: { className?: string; title?: string }) {
+export function BrandMark({ className, title = "Doppelgänger" }: { className?: string; title?: string }) {
   return (
     <svg
       viewBox="0 0 140 120"

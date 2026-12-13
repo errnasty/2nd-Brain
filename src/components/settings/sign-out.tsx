@@ -50,7 +50,7 @@ export function SignOut() {
       <CardHeader>
         <CardTitle className="text-base">Session</CardTitle>
         <CardDescription>
-          Sign out of Second Brain on this device. Your data stays safely on the server — sign back in
+          Sign out of Doppelgänger on this device. Your data stays safely on the server — sign back in
           anytime to pick up where you left off.
         </CardDescription>
       </CardHeader>

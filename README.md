@@ -1,4 +1,11 @@
-# Second Brain
+# Doppelgänger
+
+> Formerly Second Brain. Doppelgänger is one installable app for three people:
+> a character sheet (Strength, Stamina, Knowledge, and skills) with Body, Mind and
+> Money behind it. This codebase is its web app; the Mind tab is everything
+> described below. Phase 0 moved the data off Supabase into a shared Railway
+> Postgres (`app` schema here, `vitals` schema for the Vitals engine); Supabase
+> now handles sign-in only. See [docs/PHASE0.md](docs/PHASE0.md).
 
 A self-hosted reading, research, and study system. It pulls your RSS feeds and
 uploaded documents into one library, embeds everything for semantic search,

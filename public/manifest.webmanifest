@@ -1,6 +1,6 @@
 {
-  "name": "Second Brain",
-  "short_name": "2nd Brain",
+  "name": "Doppelgänger",
+  "short_name": "Doppelgänger",
   "description": "Your RSS reader, knowledge base, and AI briefing engine.",
   "start_url": "/",
   "display": "standalone",

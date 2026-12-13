@@ -15,11 +15,11 @@ import { LandingReveal } from "@/components/landing/landing-reveal";
 import { ThemeToggle } from "@/components/shell/theme-toggle";
 
 export const metadata: Metadata = {
-  title: "Second Brain — read, remember, and think with your knowledge",
+  title: "Doppelgänger — read, remember, and think with your knowledge",
   description:
     "A private home for everything you read, write, and want to remember — with an AI that actually knows your stuff. RSS reader, knowledge library, spaced-repetition study, and grounded AI chat.",
   openGraph: {
-    title: "Second Brain",
+    title: "Doppelgänger",
     description:
       "Read, organize, distill, and express. Your private knowledge base with an AI that knows your stuff.",
     type: "website",
@@ -78,7 +78,7 @@ export default async function LandingPage() {
       <header className="mx-auto w-full max-w-6xl border-b-4 border-double border-foreground px-5 pb-4 pt-5 sm:px-8">
         <div className="flex items-center justify-between gap-4">
           <div className="flex items-baseline gap-3">
-            <div className="editorial-display text-xl font-bold">Second Brain</div>
+            <div className="editorial-display text-xl font-bold">Doppelgänger</div>
             <div className="editorial-eyebrow hidden sm:block">Vol. III · Personal Edition</div>
           </div>
           <nav className="flex items-center gap-3 font-serif text-sm sm:gap-5">
@@ -139,7 +139,7 @@ export default async function LandingPage() {
                     className="landing-btn-primary inline-flex h-12 items-center gap-2 rounded-none px-6 text-sm font-semibold text-background"
                     style={{ background: "hsl(var(--foreground))" }}
                   >
-                    Start your Second Brain <ArrowRight className="landing-arr h-4 w-4" />
+                    Create your double <ArrowRight className="landing-arr h-4 w-4" />
                   </Link>
                   <Link
                     href="/guide"
@@ -428,7 +428,7 @@ export default async function LandingPage() {
               <div className="border-l border-border p-4 editorial-eyebrow">Readwise</div>
               <div className="border-l border-border p-4 editorial-eyebrow">Obsidian</div>
               <div className="border-l border-border bg-foreground p-4 font-mono text-[11px] uppercase tracking-[0.18em] text-background">
-                Second Brain
+                Doppelgänger
               </div>
             </div>
             {/* rows */}
@@ -447,7 +447,7 @@ export default async function LandingPage() {
           </div>
         </div>
         <p className="mt-5 font-serif text-sm italic text-muted-foreground">
-          Not a knock on any of them — they&apos;re wonderful tools. Second Brain is what happens when one person tries
+          Not a knock on any of them — they&apos;re wonderful tools. Doppelgänger is what happens when one person tries
           to fold &ldquo;read&rdquo;, &ldquo;keep&rdquo;, and &ldquo;recall&rdquo; into one place.
         </p>
       </section>
@@ -463,7 +463,7 @@ export default async function LandingPage() {
             >
               Build your
               <br />
-              Second Brain.
+              double.
             </h2>
           </Reveal>
           <p className="mx-auto mt-6 max-w-md font-serif text-lg text-muted-foreground">
@@ -475,7 +475,7 @@ export default async function LandingPage() {
               className="landing-btn-primary inline-flex h-12 items-center gap-2 rounded-none px-6 text-sm font-semibold text-background"
               style={{ background: "hsl(var(--foreground))" }}
             >
-              Start your Second Brain <ArrowRight className="landing-arr h-4 w-4" />
+              Create your double <ArrowRight className="landing-arr h-4 w-4" />
             </Link>
             <Link
               href="/login"
@@ -491,7 +491,7 @@ export default async function LandingPage() {
       <footer className="mx-auto w-full max-w-6xl px-5 py-10 sm:px-8 sm:py-12">
         <div className="grid grid-cols-2 gap-8 sm:grid-cols-4">
           <div className="col-span-2 sm:col-span-1">
-            <div className="editorial-display text-lg font-bold">Second Brain</div>
+            <div className="editorial-display text-lg font-bold">Doppelgänger</div>
             <div className="editorial-eyebrow mt-1.5">Vol. III · Personal Edition</div>
             <p className="mt-3.5 font-serif text-sm leading-relaxed text-muted-foreground">
               A private home for what you read.

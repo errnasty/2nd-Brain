@@ -26,6 +26,31 @@ jobs:
       - name: Unit tests
         run: npm test
 
+  migrations:
+    # Applies db/migrations to an empty pgvector Postgres, then again to prove a
+    # re-run is a no-op — the same runner production uses.
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci --legacy-peer-deps
+      - run: node scripts/db/migrate.mjs check
+      - run: node scripts/db/migrate.mjs
+      - run: node scripts/db/migrate.mjs | grep -q "Up to date."
+
   audit:
     runs-on: ubuntu-latest
     # continue-on-error: every advisory left after the safe `npm audit fix`
